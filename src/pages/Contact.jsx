@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 
 
+
+
 function Contact() {
 
   const [name, setName] = useState("")
@@ -10,7 +12,6 @@ function Contact() {
   const handleSubmit = (e)=>{
     e.preventDefault()
     console.log({name, email, message})
-    //validation code
   } 
   
 
